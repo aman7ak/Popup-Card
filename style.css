@@ -1,0 +1,133 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Inika", serif;
+}
+
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #DECDAC;
+}
+
+.container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-open.container{
+  background-color: #0000005c;
+}
+
+.box {
+  width: 600px;
+  min-height: 300px;
+  margin: 10px;
+  background-color: white;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 3px 5px 0px #0000005c;
+  position: relative;
+  padding: 32px 48px;
+}
+
+.get-btn {
+  width: 70%;
+  background-color: #EBBF53;
+  color: white;
+  padding: 10px 48px;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 50px;
+  box-shadow: 0px 4px 2px 0px #00000085;
+  cursor: pointer;
+}
+
+.popup-open .get-btn{
+  display: none;
+}
+
+.main-content {
+  height: 100%;
+  width: 100%;
+  display: none;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.popup-open .main-content{
+  display: flex;
+}
+
+.main-content i {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  color: #AFA187;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.main-content img {
+  position: absolute;
+  top: -50px;
+}
+
+.text-content {
+  align-self: flex-end;
+  margin-top: 2rem;
+  width: 50%;
+}
+
+.text-content h1 {
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.input-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.input-btn .email {
+  width: 70%;
+  color: #AFA187;
+  background-color: #EEE8DD;
+  border: 2px solid #EEE8DD;
+  padding: 10px 20px;
+  border-radius: 35px 0px 0px 35px;
+}
+
+.input-btn .subscribe {
+  width: 30%;
+  text-align: center;
+  background-color: #EBBF53;
+  border: 2px solid #EBBF53;
+  padding: 10px 20px;
+  border-radius: 0px 35px 35px 0px;
+}
+
+.email input,
+.subscribe button {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  font-family: sans-serif;
+  text-transform: uppercase;
+  background-color: transparent;
+}
+
+.email input{
+  width: 100%;
+}
+
+.subscribe button{
+  color: white;
+}
